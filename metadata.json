@@ -1,0 +1,6 @@
+{
+  "name": "Maa Arbuda Beauty Parlour",
+  "description": "Maa Arbuda Beauty Parlour offers bridal makeup, mehndi, party makeup, hair styling and beauty care services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
